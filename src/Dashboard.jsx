@@ -5,6 +5,8 @@ import { Link } from 'react-router-dom'
 
 const STORAGE_KEY = 'react-machine-coding-lab-progress'
 
+const gitHubUrl = 'https://github.com/shuklarohit0861/javaScriptcheetsheet/blob/main/react-frontend-machine-coding-workbook.md'
+
 function readProgress() {
   try {
     return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')
@@ -95,6 +97,10 @@ export default function App() {
           </div>
           <h2>{current.title}</h2>
           <p className="detail-intro">Your implementation workspace for this challenge.</p>
+
+          <a className="exercise-link" href={`${gitHubUrl}#${current.id}-${current.slug}`} target="_blank" rel="noreferrer">
+            <span>View exercise instructions on GitHub</span>
+          </a>
 
           <div className="task-card">
             <div className="task-card-head"><span className="card-icon"><Code2 size={17} /></span><strong>What to build</strong></div>

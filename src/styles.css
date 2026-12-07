@@ -615,3 +615,11 @@ footer {
     margin-top: 5%;
     margin-inline: 10%;
 }
+
+.exercise-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #0f766e;
+    text-decoration: none;
+}
