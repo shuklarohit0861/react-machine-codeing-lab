@@ -11,7 +11,7 @@ export const exercises = [
     "title": "Traffic light",
     "slug": "traffic-light",
     "level": "Beginner",
-    "status": "Not started"
+    "status": "started"
   },
   {
     "id": 3,

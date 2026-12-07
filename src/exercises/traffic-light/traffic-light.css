@@ -1,0 +1,15 @@
+.traffic-light {
+    height: 300px;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.light {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: gray;
+    transition: background-color 0.5s ease;
+}

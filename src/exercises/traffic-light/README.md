@@ -3,7 +3,7 @@
 Implement this exercise in this folder.
 
 Suggested files:
-- `TrafficLight.jsx`
+- `Exercise.jsx`
 - `traffic-light.css`
 
 ## Checklist
