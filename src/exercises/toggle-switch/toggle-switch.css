@@ -1,0 +1,77 @@
+
+.toggle-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+    cursor: pointer;
+}
+
+/* Hide checkbox visually but preserve accessibility */
+.toggle-switch input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+/* Slider background */
+.slider {
+    position: absolute;
+    inset: 0;
+    background-color: #94a3b8;
+    border-radius: 34px;
+    transition: background-color 0.3s;
+}
+
+/* Toggle circle */
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+/* Checked state */
+.toggle-switch input:checked + .slider {
+    background-color: #16a34a;
+}
+
+.toggle-switch input:checked + .slider::before {
+    transform: translateX(26px);
+}
+
+/* Keyboard accessibility */
+.toggle-switch input:focus-visible + .slider {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* ON/OFF text */
+.slider-text {
+    position: absolute;
+    top: 50%;
+    left: 7px;
+    transform: translateY(-50%);
+    font-size: 8px;
+    font-weight: 700;
+    color: white;
+    pointer-events: none;
+}
+
+.toggle-switch input:checked + .slider .slider-text {
+    left: auto;
+    right: 7px;
+}

@@ -3,7 +3,7 @@
 Implement this exercise in this folder.
 
 Suggested files:
-- `CounterWithConstraints.jsx`
+- `Exercise.jsx`
 - `counter-with-constraints.css`
 
 ## Checklist
