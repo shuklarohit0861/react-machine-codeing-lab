@@ -1,0 +1,15 @@
+.like-button {
+    height: 100px;
+    width: 200px;
+    margin: 10px;
+    border-radius: 10px;
+
+}
+
+#likes {
+    background-color: green;
+}
+
+#dislikes {
+    background-color: red;
+}
